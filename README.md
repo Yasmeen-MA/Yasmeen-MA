@@ -4,7 +4,6 @@
 
 
 🎓 **Computer Information System (CIS) Student**  
-A dedicated Junior Developer passionate about building robust applications and constantly upgrading my technical skills.
 
 <p align="center"><i>"Always learning, forever exploring"</i></p>
 
