@@ -3,8 +3,10 @@
 <h3 align="center">Delighted to be here</h3>
 
 
-🎓 **Computer Information System (CIS) Student**  
-<h5><i>"Always learning, forever exploring"</i></h5>
+<p align="center">
+  🎓 <b>Computer Information Systems (CIS) Student</b><br>
+  <i>"Always learning, forever exploring"</i>
+</p>
 
 ---
 
