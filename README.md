@@ -6,6 +6,8 @@
 🎓 **Computer Information System (CIS) Student**  
 A dedicated Junior Developer passionate about building robust applications and constantly upgrading my technical skills.
 
+<p align="center"><i>"Always learning, forever exploring"</i></p>
+
 ---
 
 ### Tech Stack & Skills
@@ -14,7 +16,7 @@ A dedicated Junior Developer passionate about building robust applications and c
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 <!--![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)-->
-![PHP](https://shields.io)
+![PHP](https://shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
 **Frontend & Styling**
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -24,7 +26,6 @@ A dedicated Junior Developer passionate about building robust applications and c
 **Databases**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-<p align="center"><i>"Always learning, forever exploring"</i></p>
 <!--
 **Yasmeen-MA/Yasmeen-MA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
