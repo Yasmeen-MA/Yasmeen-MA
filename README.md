@@ -4,8 +4,7 @@
 
 
 🎓 **Computer Information System (CIS) Student**  
-
-<p align="center"><i>"Always learning, forever exploring"</i></p>
+<h5><i>"Always learning, forever exploring"</i></h5>
 
 ---
 
