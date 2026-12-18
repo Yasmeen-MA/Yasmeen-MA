@@ -1,18 +1,18 @@
-<h1 align="center"> Peace be upon you | السلام عليكم ورحمة الله وبركاته</h2>
+<h1 align="center"> Peace be upon you | السلام عليكم ورحمة الله وبركاته</h1>
 <h2 align="center"> Hello 👋, I'm Yasmeen</h2>
-<h3 align="center">Delighted to be here! Welcome to my tech journey💮💻📖</h3>
+<h3 align="center">Delighted to be here</h3>
 
 
-🎓 **Software Engineering / CIS Student**  
+🎓 **Computer Information System (CIS) Student**  
 A dedicated Junior Developer passionate about building robust applications and constantly upgrading my technical skills.
 
 ---
 
-### 🧰 Tech Stack & Skills
+### Tech Stack & Skills
 
 **Languages & Core Programming (Intermediate/Junior Level)**
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 **Frontend & Styling**
@@ -23,8 +23,7 @@ A dedicated Junior Developer passionate about building robust applications and c
 **Databases**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-
-
+<p align="center"><i>"Always learning, forever exploring"</i></p>
 <!--
 **Yasmeen-MA/Yasmeen-MA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
